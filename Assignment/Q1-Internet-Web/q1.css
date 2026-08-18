@@ -1,0 +1,403 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #581c87, #7e22ce, #a855f7);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    color: #f3e8ff;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background: #2e1065;
+    padding: 16px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f0abfc;
+}
+
+
+/* MAIN */
+
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+
+/* CARD */
+
+.card {
+    background: white;
+    padding: 32px;
+    margin-bottom: 28px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(88, 28, 135, 0.08);
+    border: 1px solid #e9d5ff;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(88, 28, 135, 0.15);
+}
+
+.card h2 {
+    color: #581c87;
+    margin-bottom: 15px;
+    border-left: 5px solid #a855f7;
+    padding-left: 12px;
+}
+
+.card h3 {
+    color: #7e22ce;
+    margin-bottom: 8px;
+}
+
+
+/* GRID */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.grid div {
+    padding: 24px;
+    background: linear-gradient(135deg, #faf5ff, #f3e8ff);
+    border-radius: 12px;
+    border: 1px solid #e9d5ff;
+    transition: 0.3s;
+}
+
+.grid div:hover {
+    transform: translateY(-5px);
+    background: #f3e8ff;
+}
+
+
+/* DIAGRAM */
+
+.diagram {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.diagram div {
+    background: linear-gradient(135deg, #7e22ce, #a855f7);
+    color: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(126, 34, 206, 0.25);
+}
+
+.diagram span {
+    font-size: 28px;
+    color: #7e22ce;
+}
+
+
+/* URL BOX */
+
+.url-box {
+    background: #2e1065;
+    color: #f0abfc;
+    padding: 22px;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow-x: auto;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* DOMAIN LIST */
+
+.domain-list {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.domain-list span {
+    background: linear-gradient(135deg, #7e22ce, #a855f7);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.domain-list span:hover {
+    background: #581c87;
+    transform: translateY(-4px);
+}
+
+
+/* COMPARISON */
+
+.comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.comparison div {
+    padding: 25px;
+    background: #faf5ff;
+    border-radius: 12px;
+    border: 1px solid #e9d5ff;
+}
+
+.comparison h3 {
+    color: #7e22ce;
+}
+
+
+/* STEPS */
+
+.steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.steps div {
+    background: linear-gradient(135deg, #581c87, #7e22ce);
+    color: white;
+    padding: 18px;
+    text-align: center;
+    border-radius: 12px;
+    min-width: 150px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(88, 28, 135, 0.18);
+}
+
+.steps div:hover {
+    background: #a855f7;
+    transform: translateY(-5px);
+}
+
+
+/* TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+th,
+td {
+    border: 1px solid #ddd6fe;
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background: #581c87;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #faf5ff;
+}
+
+tr:hover {
+    background: #f3e8ff;
+}
+
+
+/* EXTRA CONTENT */
+
+.highlight {
+    background: linear-gradient(135deg, #581c87, #a855f7);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.highlight h3 {
+    color: #f0abfc;
+    margin-bottom: 8px;
+}
+
+.info-box {
+    padding: 20px;
+    margin-top: 20px;
+    background: #fdf4ff;
+    border-left: 5px solid #a855f7;
+    border-radius: 8px;
+}
+
+.info-box strong {
+    color: #7e22ce;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #2e1065;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 45px;
+}
+
+footer p {
+    color: #ddd6fe;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 45px 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 14px;
+    }
+
+    main {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .grid,
+    .comparison {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    .steps {
+        flex-direction: column;
+    }
+
+    .steps div {
+        width: 100%;
+    }
+
+    .diagram {
+        flex-direction: column;
+    }
+
+    .diagram div {
+        width: 90%;
+        text-align: center;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 4px;
+    }
+
+    .card h2 {
+        font-size: 22px;
+    }
+
+    .domain-list {
+        justify-content: center;
+    }
+
+    .domain-list span {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}

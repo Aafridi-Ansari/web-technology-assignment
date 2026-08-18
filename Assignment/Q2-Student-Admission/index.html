@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Admission Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Student Admission Portal</h1>
+        <p>Apply for Your Future Today</p>
+    </header>
+
+
+    <nav>
+        <a href="#personal">Personal</a>
+        <a href="#contact">Contact</a>
+        <a href="#academic">Academic</a>
+        <a href="#documents">Documents</a>
+        <a href="#declaration">Declaration</a>
+    </nav>
+
+
+    <main class="container">
+
+        <section class="form-card">
+
+            <h2>Admission Application</h2>
+
+            <p class="intro">
+                Please fill in all required details to complete your
+                college admission application.
+            </p>
+
+
+            <form id="admissionForm">
+
+                <fieldset id="personal">
+
+                    <legend>Personal Information</legend>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+
+                            <input
+                                type="text"
+                                id="fname"
+                                name="fname"
+                                placeholder="Enter first name"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+
+                            <input
+                                type="text"
+                                id="lname"
+                                name="lname"
+                                placeholder="Enter last name"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="dob">
+                                Date of Birth
+                            </label>
+
+                            <input
+                                type="date"
+                                id="dob"
+                                name="dob"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Gender</label>
+
+                            <div class="radio-group">
+
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="gender"
+                                        value="Male"
+                                        required
+                                    >
+                                    Male
+                                </label>
+
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="gender"
+                                        value="Female"
+                                    >
+                                    Female
+                                </label>
+
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="gender"
+                                        value="Other"
+                                    >
+                                    Other
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </fieldset>
+
+
+                <fieldset id="contact">
+
+                    <legend>Contact Information</legend>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="example@email.com"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="phone">
+                                Mobile Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="10-digit mobile number"
+                                pattern="[0-9]{10}"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="address">
+                            Address
+                        </label>
+
+                        <textarea
+                            id="address"
+                            name="address"
+                            rows="4"
+                            placeholder="Enter your complete address"
+                            required
+                        ></textarea>
+
+                    </div>
+
+                </fieldset>
+
+
+                <fieldset id="academic">
+
+                    <legend>Academic Information</legend>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="course">
+                                Select Course
+                            </label>
+
+                            <select
+                                id="course"
+                                name="course"
+                                required
+                            >
+
+                                <option value="">
+                                    -- Select Course --
+                                </option>
+
+                                <option value="CSE">
+                                    Computer Science Engineering
+                                </option>
+
+                                <option value="ECE">
+                                    Electronics and Communication Engineering
+                                </option>
+
+                                <option value="EEE">
+                                    Electrical and Electronics Engineering
+                                </option>
+
+                                <option value="MECH">
+                                    Mechanical Engineering
+                                </option>
+
+                                <option value="CIVIL">
+                                    Civil Engineering
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="percentage">
+                                Previous Percentage
+                            </label>
+
+                            <input
+                                type="number"
+                                id="percentage"
+                                name="percentage"
+                                min="0"
+                                max="100"
+                                step="0.01"
+                                placeholder="Enter percentage"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="year">
+                                Year of Admission
+                            </label>
+
+                            <input
+                                type="number"
+                                id="year"
+                                name="year"
+                                value="2026"
+                                min="2026"
+                                max="2030"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="website">
+                                Personal Website
+                            </label>
+
+                            <input
+                                type="url"
+                                id="website"
+                                name="website"
+                                placeholder="https://example.com"
+                            >
+
+                        </div>
+
+                    </div>
+
+                </fieldset>
+
+
+                <fieldset>
+
+                    <legend>College Information</legend>
+
+                    <div class="media-section">
+
+                        <img
+                            src="https://placehold.co/600x250/6d28d9/ffffff?text=College+Campus"
+                            alt="College Campus"
+                            class="college-image"
+                        >
+
+                        <div class="media-text">
+
+                            <h3>Welcome to Our College</h3>
+
+                            <p>
+                                Our college provides quality education,
+                                modern laboratories, experienced faculty
+                                and excellent opportunities for students
+                                to build their careers.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="media-controls">
+
+                        <h3>College Introduction Video</h3>
+
+                        <video controls width="100%">
+
+                            <source
+                                src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                                type="video/mp4"
+                            >
+
+                            Your browser does not support video.
+
+                        </video>
+
+                    </div>
+
+
+                    <div class="media-controls">
+
+                        <h3>Audio Introduction</h3>
+
+                        <audio controls>
+
+                            <source
+                                src="https://www.w3schools.com/html/horse.mp3"
+                                type="audio/mpeg"
+                            >
+
+                            Your browser does not support audio.
+
+                        </audio>
+
+                    </div>
+
+                </fieldset>
+
+
+                <fieldset id="documents">
+
+                    <legend>Required Documents</legend>
+
+                    <div class="form-group">
+
+                        <label for="photo">
+                            Upload Student Photo
+                        </label>
+
+                        <input
+                            type="file"
+                            id="photo"
+                            name="photo"
+                            accept="image/*"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="document">
+                            Upload Mark Sheet
+                        </label>
+
+                        <input
+                            type="file"
+                            id="document"
+                            name="document"
+                            accept=".pdf,.jpg,.jpeg,.png"
+                            required
+                        >
+
+                    </div>
+
+                </fieldset>
+
+
+                <fieldset id="declaration">
+
+                    <legend>Declaration</legend>
+
+                    <label class="checkbox-label">
+
+                        <input
+                            type="checkbox"
+                            id="declarationCheck"
+                            required
+                        >
+
+                        I declare that all the information provided
+                        by me is correct and complete.
+
+                    </label>
+
+                </fieldset>
+
+
+                <div class="buttons">
+
+                    <button
+                        type="submit"
+                        class="submit-btn"
+                    >
+                        Submit Application
+                    </button>
+
+                    <button
+                        type="reset"
+                        class="reset-btn"
+                    >
+                        Reset Form
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <h3>Student Admission Portal</h3>
+
+        <p>© 2026 Student Admission Portal</p>
+
+        <p>Designed using HTML5 & CSS3</p>
+
+    </footer>
+
+
+    <script>
+
+        document
+            .getElementById("admissionForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                alert(
+                    "Admission application submitted successfully!"
+                );
+
+            });
+
+    </script>
+
+</body>
+
+</html>

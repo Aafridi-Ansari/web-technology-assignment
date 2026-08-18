@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+header {
+    position: relative;
+    padding: 65px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #4c1d95, #7c3aed, #a855f7);
+    overflow: hidden;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    top: -90px;
+    left: -60px;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+    right: -100px;
+    bottom: -150px;
+}
+
+header h1 {
+    position: relative;
+    z-index: 2;
+    font-size: clamp(32px, 5vw, 50px);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+header p {
+    position: relative;
+    z-index: 2;
+    color: #f3e8ff;
+    font-size: 16px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 55px auto;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading h2 {
+    color: #581c87;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.heading p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.assignment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.assignment-card {
+    position: relative;
+    padding: 32px;
+    background: white;
+    border: 1px solid #e9d5ff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(88, 28, 135, 0.08);
+    transition: 0.3s ease;
+}
+
+.assignment-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(#6d28d9, #c026d3);
+    transition: 0.3s;
+}
+
+.assignment-card:hover {
+    transform: translateY(-8px);
+    border-color: #d8b4fe;
+    box-shadow: 0 18px 40px rgba(88, 28, 135, 0.15);
+}
+
+.assignment-card:hover::before {
+    width: 8px;
+}
+
+.q-number {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #581c87, #a855f7);
+    color: white;
+    font-weight: 800;
+    box-shadow: 0 8px 18px rgba(88, 28, 135, 0.2);
+    margin-bottom: 20px;
+}
+
+.assignment-card h3 {
+    color: #581c87;
+    font-size: 21px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.assignment-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.assignment-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #6d28d9, #9333ea);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 6px 15px rgba(109, 40, 217, 0.2);
+    transition: 0.3s;
+}
+
+.assignment-card a:hover {
+    transform: translateX(5px);
+    background: linear-gradient(135deg, #a855f7, #7e22ce);
+    box-shadow: 0 8px 20px rgba(109, 40, 217, 0.3);
+}
+
+.assignment-card a span {
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.assignment-card a:hover span {
+    transform: translateX(5px);
+}
+
+footer {
+    margin-top: 70px;
+    padding: 35px 20px;
+    background: linear-gradient(135deg, #2e1065, #4c1d95);
+    color: white;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px;
+    color: #ddd6fe;
+    font-size: 14px;
+}
+
+@media (max-width: 800px) {
+
+    .assignment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    header {
+        padding: 55px 20px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .container {
+        margin: 40px auto;
+    }
+
+    .heading h2 {
+        font-size: 28px;
+    }
+
+    .assignment-card {
+        padding: 25px;
+    }
+
+    .assignment-card h3 {
+        font-size: 19px;
+    }
+
+    .assignment-card p {
+        font-size: 13px;
+    }
+
+    .assignment-card a {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+.assignment-card {
+    animation: cardAppear 0.6s ease both;
+}
+
+.assignment-card:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.assignment-card:nth-child(2) {
+    animation-delay: 0.10s;
+}
+
+.assignment-card:nth-child(3) {
+    animation-delay: 0.15s;
+}
+
+.assignment-card:nth-child(4) {
+    animation-delay: 0.20s;
+}
+
+.assignment-card:nth-child(5) {
+    animation-delay: 0.25s;
+}
+
+.assignment-card:nth-child(6) {
+    animation-delay: 0.30s;
+}
+
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

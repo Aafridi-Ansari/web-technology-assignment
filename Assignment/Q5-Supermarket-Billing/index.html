@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshMart Billing System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">🛒</div>
+        <h1>FreshMart</h1>
+        <p>Smart Supermarket Billing System</p>
+    </header>
+
+    <main class="container">
+
+        <section class="billing-card">
+
+            <div class="title">
+                <span>🧾</span>
+                <div>
+                    <h2>Customer Bill</h2>
+                    <p>Enter product details below</p>
+                </div>
+            </div>
+
+            <div class="customer">
+                <label for="customerName">Customer Name</label>
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter customer name"
+                >
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Unit Price</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>
+                                <span class="product-icon">🍚</span>
+                                Rice
+                            </td>
+
+                            <td>
+                                <input
+                                    type="number"
+                                    id="quantity1"
+                                    min="0"
+                                    placeholder="0"
+                                >
+                            </td>
+
+                            <td>
+                                <input
+                                    type="number"
+                                    id="price1"
+                                    min="0"
+                                    placeholder="₹ 0"
+                                >
+                            </td>
+
+                            <td>
+                                <strong id="amount1">₹0.00</strong>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <span class="product-icon">🫗</span>
+                                Cooking Oil
+                            </td>
+
+                            <td>
+                                <input
+                                    type="number"
+                                    id="quantity2"
+                                    min="0"
+                                    placeholder="0"
+                                >
+                            </td>
+
+                            <td>
+                                <input
+                                    type="number"
+                                    id="price2"
+                                    min="0"
+                                    placeholder="₹ 0"
+                                >
+                            </td>
+
+                            <td>
+                                <strong id="amount2">₹0.00</strong>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <span class="product-icon">🍬</span>
+                                Sugar
+                            </td>
+
+                            <td>
+                                <input
+                                    type="number"
+                                    id="quantity3"
+                                    min="0"
+                                    placeholder="0"
+                                >
+                            </td>
+
+                            <td>
+                                <input
+                                    type="number"
+                                    id="price3"
+                                    min="0"
+                                    placeholder="₹ 0"
+                                >
+                            </td>
+
+                            <td>
+                                <strong id="amount3">₹0.00</strong>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="buttons">
+
+                <button
+                    class="calculate-btn"
+                    onclick="calculateBill()"
+                >
+                    Generate Bill
+                </button>
+
+                <button
+                    class="clear-btn"
+                    onclick="clearBill()"
+                >
+                    Clear
+                </button>
+
+            </div>
+
+            <section
+                class="bill-summary"
+                id="billSummary"
+            >
+
+                <div class="summary-header">
+                    <h2>Bill Summary</h2>
+                    <span>✓ Calculated</span>
+                </div>
+
+                <div class="customer-result">
+                    <span>Customer</span>
+                    <strong id="displayCustomer">-</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <strong id="totalBill">₹0.00</strong>
+                </div>
+
+                <div class="summary-row discount-row">
+                    <span>Discount</span>
+                    <strong id="discount">₹0.00</strong>
+                </div>
+
+                <div class="final-row">
+                    <span>Total Payable</span>
+                    <strong id="finalAmount">₹0.00</strong>
+                </div>
+
+                <div
+                    class="discount-message"
+                    id="discountMessage"
+                >
+                    No discount applied.
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <section class="offer-card">
+
+            <div class="offer-icon">🎁</div>
+
+            <div>
+                <span class="offer-label">SPECIAL OFFER</span>
+
+                <h2>Save 10% on Big Orders</h2>
+
+                <p>
+                    Get an instant 10% discount when your
+                    shopping bill exceeds ₹2000.
+                </p>
+            </div>
+
+            <div class="offer-price">
+                <strong>10%</strong>
+                <span>OFF</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer-logo">
+            🛒 FreshMart
+        </div>
+
+        <p>
+            Smart Supermarket Billing System
+        </p>
+
+        <small>
+            Web Technology Assignment - Q5
+        </small>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

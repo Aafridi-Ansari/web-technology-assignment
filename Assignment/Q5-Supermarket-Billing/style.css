@@ -1,0 +1,434 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0fdf4;
+    color: #172033;
+    line-height: 1.6;
+}
+
+.header {
+    background: linear-gradient(135deg, #047857, #10b981, #34d399);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.logo {
+    font-size: 45px;
+    margin-bottom: 5px;
+}
+
+.header h1 {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-size: 17px;
+    color: #d1fae5;
+}
+
+.container {
+    width: 92%;
+    max-width: 1050px;
+    margin: 40px auto;
+}
+
+.billing-card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(5, 150, 105, 0.10);
+    border: 1px solid #d1fae5;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.title > span {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dcfce7;
+    border-radius: 14px;
+    font-size: 28px;
+}
+
+.title h2 {
+    color: #065f46;
+    font-size: 28px;
+}
+
+.title p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.customer {
+    margin-bottom: 25px;
+}
+
+.customer label {
+    display: block;
+    font-weight: bold;
+    color: #065f46;
+    margin-bottom: 8px;
+}
+
+.customer input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #bbf7d0;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fafffb;
+}
+
+input:focus {
+    outline: none;
+    border-color: #10b981;
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.12);
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border: 1px solid #d1fae5;
+    border-radius: 12px;
+}
+
+th,
+td {
+    padding: 16px 14px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+    background: #065f46;
+    color: white;
+    font-size: 14px;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background: #f0fdf4;
+}
+
+td:first-child {
+    text-align: left;
+    font-weight: bold;
+    color: #065f46;
+    white-space: nowrap;
+}
+
+.product-icon {
+    margin-right: 7px;
+}
+
+td input {
+    width: 100%;
+    min-width: 85px;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    text-align: center;
+}
+
+td strong {
+    color: #047857;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.calculate-btn {
+    background: #059669;
+    color: white;
+}
+
+.calculate-btn:hover {
+    background: #047857;
+    transform: translateY(-2px);
+}
+
+.clear-btn {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.clear-btn:hover {
+    background: #e2e8f0;
+}
+
+.bill-summary {
+    display: none;
+    margin-top: 35px;
+    padding: 25px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 15px;
+}
+
+.summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.summary-header h2 {
+    color: #065f46;
+}
+
+.summary-header span {
+    background: #dcfce7;
+    color: #166534;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.customer-result {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: white;
+    border-radius: 9px;
+}
+
+.customer-result span {
+    color: #64748b;
+}
+
+.customer-result strong {
+    color: #065f46;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 5px;
+    border-bottom: 1px solid #d1fae5;
+}
+
+.summary-row strong {
+    color: #047857;
+}
+
+.discount-row strong {
+    color: #16a34a;
+}
+
+.final-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding: 20px;
+    background: #065f46;
+    color: white;
+    border-radius: 10px;
+}
+
+.final-row span {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.final-row strong {
+    font-size: 25px;
+}
+
+.discount-message {
+    margin-top: 18px;
+    padding: 13px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.warning {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.offer-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 25px 30px;
+    background: linear-gradient(135deg, #064e3b, #047857);
+    color: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(6, 78, 59, 0.18);
+}
+
+.offer-icon {
+    font-size: 42px;
+}
+
+.offer-card h2 {
+    margin: 3px 0;
+}
+
+.offer-card p {
+    color: #d1fae5;
+}
+
+.offer-label {
+    color: #6ee7b7;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.offer-price {
+    margin-left: auto;
+    min-width: 80px;
+    text-align: center;
+    background: #34d399;
+    color: #064e3b;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.offer-price strong {
+    display: block;
+    font-size: 25px;
+}
+
+.offer-price span {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 30px;
+    background: #022c22;
+    color: white;
+    text-align: center;
+}
+
+.footer-logo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+footer p {
+    color: #a7f3d0;
+}
+
+footer small {
+    color: #6ee7b7;
+}
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 40px 15px;
+    }
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .billing-card {
+        padding: 22px;
+    }
+
+    .title h2 {
+        font-size: 23px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .offer-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .offer-price {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .container {
+        width: 95%;
+    }
+
+    th,
+    td {
+        padding: 10px 7px;
+        font-size: 13px;
+    }
+
+    .summary-header {
+        align-items: flex-start;
+        gap: 10px;
+        flex-direction: column;
+    }
+
+    .customer-result,
+    .summary-row,
+    .final-row {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .final-row strong {
+        font-size: 22px;
+    }
+}
